@@ -87,7 +87,7 @@
     <string name="setting_use_usage_access_desc">Вместо специальных возможностей (Заморозка, блокировка приложения, динамическая ночная подсветка)</string>
     <!-- Button Remap -->
     <string name="button_remap_enable_title">Включить переназначение кнопок</string>
-    <string name="button_remap_use_shizuku_title">Использовать Shizuku или Root</string>
+    <string name="button_remap_use_shizuku_title">Использовать Shizuku</string>
     <string name="button_remap_use_shizuku_desc">Работает с выключенным экраном (рекомендуется)</string>
     <string name="shizuku_not_running_toast">Shizuku не запущен</string>
     <string name="shizuku_detected_prefix">Обнаружено %1$s</string>
@@ -2827,7 +2827,7 @@
     <string name="action_licenses_and_credits">Лицензии</string>
     <string name="setting_force_mobile_layout_title">Force mobile layout</string>
     <string name="island_notif_skip_chat_pictures_title">Skip chat pictures for</string>
-    <string name="island_always_gestures_portrait_only_title">Only when portrait</string>
+    <string name="island_always_gestures_portrait_only_title">только в портрете</string>
     <string name="duo_island_combine_mode_title">Combined mode</string>
     <string name="duo_island_combine_mode_single">Single</string>
     <string name="duo_island_combine_mode_dynamic">Dynamic</string>
@@ -2885,4 +2885,6 @@
     <string name="about_desc_link_shorteners">Shortener apps installed on this device appear in the link sheet. Tapping one sends the link to that app, which takes over from there.</string>
     <string name="link_shorteners_recommend_desc">Create temporary short links with timers, passcodes and one-time views straight from the link sheet.</string>
     <string name="link_shorteners_get">Get the app</string>
+    <string name="island_notif_condensed_info_title">стиль выглядывания </string>
+    <string name="island_notif_peek_style_full">обычный</string>
 </resources>
